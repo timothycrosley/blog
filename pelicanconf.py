@@ -35,8 +35,7 @@ LINKS = (('Pelican', 'http://getpelican.com/'),
          ('Python.org', 'http://python.org/'),
          ('Jinja2', 'http://jinja.pocoo.org/'),
          ('You can modify those links in your config file', '#'),)
-TINYLETTER_USERNAME = "timothycrosley"
-TINYLETTER_NEWSLETTER = "The latest from Timothy Crosley"
+FOLLOWIT_ACTION = "https://api.follow.it/subscription-form/ZlE3T3R6amVJRUYvMVZJaUZVV2NFZ0RqREIyOWdIcXZQdW0vV04vbC8wKzRNUEpXdXp0dzY2andjamdpcTlubWllUkp1K1A0Z29yYkR0ZUx5QmZuckVjejV6cFhQeFloOE12Z0tDcitFRjZIaXZtV1BpUkdjN3lGM200K1NKL2J8WW1MTlhnYTdoY2VhVElEbXZBakpnZ0g5aFJ3UTZZNGVLWWluWlhSOUNnZz0=/8"
 DEFAULT_PAGINATION = 5
 GOOGLE_ANALYTICS = 'UA-144936423-1'
 DISQUS_SITENAME = 'timothycrosley-com'
