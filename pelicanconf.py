@@ -19,7 +19,6 @@ TIMEZONE = 'US/Pacific'
 DEFAULT_LANG = 'en'
 TITLE = "Timothy Crosley"
 TAGLINE = "Home Page of Timothy Crosley. Builder, Software Engineer, and Open Source Enthusiast. Creator of PNW Kid Software (pnw.kids), isort, Hug, Concentration, and more."
-MENUITEMS = (('pnw.kids', 'https://pnw.kids/'),)
 
 # Feed generation is usually not desired when developing
 FEED_ALL_ATOM = 'feeds/all.atom.xml'
