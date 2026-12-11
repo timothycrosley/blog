@@ -5,29 +5,36 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>https://timothycrosley.com/</loc>
-<lastmod>2020-11-27T21:05:45-00:00</lastmod>
+<lastmod>2026-12-10T22:41:33-00:00</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>https://timothycrosley.com/archives.html</loc>
-<lastmod>2020-11-27T21:05:45-00:00</lastmod>
+<lastmod>2026-12-10T22:41:33-00:00</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>https://timothycrosley.com/tags.html</loc>
-<lastmod>2020-11-27T21:05:45-00:00</lastmod>
+<lastmod>2026-12-10T22:41:33-00:00</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>https://timothycrosley.com/categories.html</loc>
-<lastmod>2020-11-27T21:05:45-00:00</lastmod>
+<lastmod>2026-12-10T22:41:33-00:00</lastmod>
 <changefreq>daily</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>https://timothycrosley.com/im-a-builder-now</loc>
+<lastmod>2026-12-08T08:00:00-08:00</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.5</priority>
 </url>
 
@@ -123,6 +130,48 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 </url>
 
 <url>
+<loc>https://timothycrosley.com/category/personal.html</loc>
+<lastmod>2026-12-08T08:00:00-07:53</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>https://timothycrosley.com/tag/personal.html</loc>
+<lastmod>2026-12-08T08:00:00-07:53</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>https://timothycrosley.com/tag/career.html</loc>
+<lastmod>2026-12-08T08:00:00-07:53</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>https://timothycrosley.com/tag/ai.html</loc>
+<lastmod>2026-12-08T08:00:00-07:53</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>https://timothycrosley.com/tag/building.html</loc>
+<lastmod>2026-12-08T08:00:00-07:53</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>https://timothycrosley.com/tag/python.html</loc>
+<lastmod>2026-12-08T08:00:00-07:53</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
 <loc>https://timothycrosley.com/tag/projects.html</loc>
 <lastmod>2020-11-26T10:00:00-07:53</lastmod>
 <changefreq>daily</changefreq>
@@ -172,13 +221,6 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 </url>
 
 <url>
-<loc>https://timothycrosley.com/tag/personal.html</loc>
-<lastmod>2019-08-11T08:00:00-07:53</lastmod>
-<changefreq>daily</changefreq>
-<priority>0.5</priority>
-</url>
-
-<url>
 <loc>https://timothycrosley.com/tag/history.html</loc>
 <lastmod>2019-08-11T08:00:00-07:53</lastmod>
 <changefreq>daily</changefreq>
@@ -187,7 +229,7 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>https://timothycrosley.com/author/timothycrosley.html</loc>
-<lastmod>2020-11-26T10:00:00-07:53</lastmod>
+<lastmod>2026-12-08T08:00:00-07:53</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.5</priority>
 </url>
