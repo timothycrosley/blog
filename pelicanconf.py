@@ -10,7 +10,7 @@ SITENAME = 'TimothyCrosley.com'
 SITEURL = 'https://timothycrosley.com'
 ARTICLE_URL = "{slug}"
 
-DESCRIPTION_SIDEBAR = 'Software Engineer and Open Source Enthusiast. Creator of <a href="https://github.com/timothycrosley/isort">isort</a>, <a href="https://github.com/hugapi/hug">Hug</a>, <a href="https://github.com/timothycrosley/concentration">Concentration</a>, and many other Python tools and libraries.'
+DESCRIPTION_SIDEBAR = 'Builder, Software Engineer, and Open Source Enthusiast. Creator of <a href="https://pnw.kids/">PNW Kid Software (pnw.kids)</a>, <a href="https://github.com/timothycrosley/isort">isort</a>, <a href="https://github.com/hugapi/hug">Hug</a>, <a href="https://github.com/timothycrosley/concentration">Concentration</a>, and many other tools, games, and libraries.'
 
 PATH = 'content'
 
@@ -18,7 +18,8 @@ TIMEZONE = 'US/Pacific'
 
 DEFAULT_LANG = 'en'
 TITLE = "Timothy Crosley"
-TAGLINE = "Home Page of Timothy Crosley. Software Engineer and Open Source Enthusiast. Creator of isort, Hug, Concentration, and more."
+TAGLINE = "Home Page of Timothy Crosley. Builder, Software Engineer, and Open Source Enthusiast. Creator of PNW Kid Software (pnw.kids), isort, Hug, Concentration, and more."
+MENUITEMS = (('pnw.kids', 'https://pnw.kids/'),)
 
 # Feed generation is usually not desired when developing
 FEED_ALL_ATOM = 'feeds/all.atom.xml'
