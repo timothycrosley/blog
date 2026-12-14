@@ -4,6 +4,8 @@ Author: timothycrosley
 Category: Personal
 Tags: Personal, Career, AI, Building, Python
 slug: im-a-builder-now
+Description: After burnout, 8 months away from a keyboard, and watching AI reshape software engineering, I realized my identity was never "Python developer" — it was always building.
+Image: https://timothycrosley.com/images/builder_now.jpeg
 
 [![Hand-drawn graph of Things I'm Building over Time](images/builder_now.jpeg)](images/builder_now.jpeg)
 
