@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+  <link href="http://gmpg.org/xfn/11" rel="profile">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+  <!-- Enable responsiveness on mobile devices-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <meta name="HandheldFriendly" content="True">
+
+  <!-- Description -->
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Health plans have to publish what they actually pay clinics. I built BenefitPredict, a free, open-source tool that turns those files into plan comparisons and care cost estimates. For me, it found a plan that&#39;s cheaper in the best, expected and worst case."/>
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:site" content="@">
+  <meta property="twitter:title" content="BenefitPredict.org: Know What Care Costs Before You Get It - Timothy Crosley" />
+  <meta property="twitter:description" content="Health plans have to publish what they actually pay clinics. I built BenefitPredict, a free, open-source tool that turns those files into plan comparisons and care cost estimates. For me, it found a plan that&#39;s cheaper in the best, expected and worst case." />
+  <meta property="twitter:image" content="https://timothycrosley.com/images/benefitpredict_social.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="BenefitPredict.org: Know What Care Costs Before You Get It - Timothy Crosley" />
+  <meta property="og:description" content=" Health plans have to publish what they actually pay clinics. I built BenefitPredict, a free, open-source tool that turns those files into plan comparisons and care cost estimates. For me, it found a plan that&#39;s cheaper in the best, expected and worst case. " />
+  <meta property="og:url" content="https://timothycrosley.com/benefitpredict" />
+  <meta property="og:site_name" content="BenefitPredict.org: Know What Care Costs Before You Get It - Timothy Crosley" />
+  <meta property="og:image" content="https://timothycrosley.com/images/benefitpredict_social.png" />
+  <meta property="og:image:secure_url" content="https://timothycrosley.com/images/benefitpredict_social.png" />
+
+  <title>
+    BenefitPredict.org: Know What Care Costs Before You Get It - Timothy Crosley
+  </title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="https://timothycrosley.com/theme/css/poole.css">
+  <link rel="stylesheet" href="https://timothycrosley.com/theme/css/syntax.css">
+  <link rel="stylesheet" href="https://timothycrosley.com/theme/css/hyde.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Sans:400,400italic,700|Abril+Fatface">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
+  <link rel="shortcut icon" type="image/png" href="https://timothycrosley.com/favicon.ico" />
+
+  <!-- RSS -->
+  <!-- <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml"> -->
+</head>
+  <!-- TODO: Add theme color variable -->
+  <body>
+    <!-- http://tholman.com/github-corners/ -->
+      <a href="https://github.com/timothycrosley/blog" target="_blank" class="github-corner" aria-label="View source on GitHub"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+
+<div class="sidebar">
+  <div class="container">
+    <div class="sidebar-about">
+      <h1>
+        <a href="https://timothycrosley.com">
+          Timothy Crosley
+        </a>
+      </h1>
+      <p class="lead">Builder, Software Engineer, and Open Source Enthusiast. Creator of <a href="https://pnw.kids/">PNW Kid Software (pnw.kids)</a>, <a href="https://github.com/timothycrosley/isort">isort</a>, <a href="https://github.com/hugapi/hug">Hug</a>, <a href="https://github.com/timothycrosley/concentration">Concentration</a>, and many other tools, games, and libraries.</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a class="sidebar-nav-item" href="https://timothycrosley.com">Home</a>
+    </nav>
+
+    <div class="sidebar-social">
+        <a class="sidebar-social-item" href="https://github.com/timothycrosley" target="_blank">
+          <i class="fab fa-lg fa-github"></i>
+        </a>
+        <a class="sidebar-social-item" href="https://twitter.com/timothycrosley" target="_blank">
+          <i class="fab fa-lg fa-twitter"></i>
+        </a>
+        <a class="sidebar-social-item" href="https://www.linkedin.com/in/timothycrosley/" target="_blank">
+          <i class="fab fa-lg fa-linkedin"></i>
+        </a>
+        <a class="sidebar-social-item" href="https://www.reddit.com/user/timothycrosley" target="_blank">
+          <i class="fab fa-lg fa-reddit"></i>
+        </a>
+        <a class="sidebar-social-item" href="https://news.ycombinator.com/user?id=timothycrosley" target="_blank">
+          <i class="fab fa-lg fa-hacker-news"></i>
+        </a>
+        <a class="sidebar-social-item" href="https://pypi.org/user/timothycrosley/" target="_blank">
+          <i class="fab fa-lg fa-python"></i>
+        </a>
+        <a class="sidebar-social-item" href="https://gitter.im/timothycrosley" target="_blank">
+          <i class="fab fa-lg fa-gitter"></i>
+        </a>
+        <a class="sidebar-social-item" href="https://www.youtube.com/user/timothycrosley/videos" target="_blank">
+          <i class="fab fa-lg fa-youtube"></i>
+        </a>
+    </div>
+
+    <div class="sidebar-newsletter">
+        <p>Subscribe to <a href="https://timothycrosley.com/subscribe">The latest from Timothy Crosley</a> for updates on upcoming projects and new blog posts.</p>
+      <p>Or, follow along via <a href="/feeds/all.rss.xml">RSS</a>/<a href="/feeds/all.atom.xml">Atom</a> feeds.</p>
+    </div>
+
+    <div class="sidebar-copyright">
+      <p>&copy; <a href="mailto:timothy.crosley@gmail.com">Timothy Edmund Crosley</a> 2026.</p>
+    </div>
+  </div>
+</div>
+    <div class="content container">
+<div class="post">
+  <h1 class="post-title">BenefitPredict.org: Know What Care Costs Before You Get It</h1>
+    <span class="post-date">13 December 2026 &middot; 9 min read</span>
+  <p><a href="https://benefitpredict.org/"><img alt="BenefitPredict comparing Regence Bronze Essential 9000 and Premera Cascade Complete Gold: expected cost $2,238 vs $10,890, best case $2,233 vs $10,890, worst case $13,052 vs $15,910" src="images/benefitpredict_comparison.png"></a></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Title/Link:</td>
+<td><a href="https://benefitpredict.org/">BenefitPredict</a></td>
+</tr>
+<tr>
+<td>Pitch:</td>
+<td>Know what your health plan and your care will actually cost, using the prices insurers negotiated with your local clinics.</td>
+</tr>
+<tr>
+<td>Read if:</td>
+<td>You buy your own health insurance, are choosing a plan for 2027, or have ever been surprised by a medical bill.</td>
+</tr>
+<tr>
+<td>Skip if:</td>
+<td>Someone else picks your plan and pays your bills.</td>
+</tr>
+<tr>
+<td>Source:</td>
+<td><a href="https://github.com/timothycrosley/benefitpredict">github.com/timothycrosley/benefitpredict</a></td>
+</tr>
+</tbody>
+</table>
+<p>While I was working in Ohio for Path Robotics, I was very stressed. I had just moved my family across the country, rushed to get my daughter into a good school, and decided to work with physical hardware for the first time. I really wanted to prove I could handle it all in stride and crush this new challenge. So I let my bedtime slide. I researched things late into the night and worked extra hours. It was fine. It was temporary.</p>
+<p>Well, my body didn't think it was fine. My minor hand eczema got worse and worse until it developed a nasty secondary infection. I put more cream on it and tried to ignore it. Then, one night, one of my fingers turned bright red. I tried to put it out of my mind and keep coding.</p>
+<p>It started to burn. I touched it with my other hand, and it was burning hot. Not good. Then I saw a red line start moving up from it, and I freaked out. The problem was that it was late at night, and every doctor's office or in-network urgent care I would have gone to was closed. I didn't think it was bad enough for the emergency room, or at least I hoped not, because that would be expensive. But I knew I needed to deal with it now.</p>
+<h2>The urgent care bill</h2>
+<p>So I went to an out-of-network urgent care, the only place that was open. It was cellulitis, and it was spreading. They injected me with broad-spectrum antibiotics and sent me home with more. The bill was almost a thousand dollars, but they gave me an itemized bill and told me to send it to my insurance company.</p>
+<p>The insurance company, of course, would have none of that. It was out of network, and because it was a freestanding urgent care rather than an emergency room, I wasn't protected. It turns out that if I had gone to an ER that night, I would have paid only around $200. A costly mistake.</p>
+<h2>A year on a marketplace plan</h2>
+<p>For most of this year, I've been on a career break. That meant many things, but most relevant to this post, it meant I had to keep my costs under control, and I had to switch to a marketplace health plan. So I optimized. I carefully picked a plan that my doctors accepted and that fit the care I expected in 2026, and I pored over plan documents and formularies to keep my costs down as best I could.</p>
+<p>Even so, I accidentally paid $320 more than I needed to for a routine ultrasound on my Gold plan, after I had already met my deductible. That one was on me. The plan document was clear: I got it done at a hospital facility, so it had a $350 minimum copay even after the deductible. Lesson learned. I reread the documents, updated my mental model, and promised myself I wouldn't make that mistake again.</p>
+<h2>The sleep study</h2>
+<p>I didn't. But the amount of time it took to avoid mistakes like that really surprised me.</p>
+<p>A few years ago, I was diagnosed with mild sleep apnea. Since it was mild, and I was diagnosed with Barrett's esophagus around the same time, I treated the Barrett's, hoping it was the underlying cause and that both would go away. This year, despite the treatment, I kept waking up multiple times a night gasping for air. I knew I had to give in and get CPAP therapy, just like my dad had my whole life growing up.</p>
+<p>That was easier said than done. My old sleep study was too old for my insurance to accept, and the major hospital-affiliated sleep clinics on my plan had waits that would push me into the next year. I found two independent clinics that could do an at-home sleep study quickly. The first had great ratings and could see me within a week. At that appointment, they said I needed a sleep study urgently and scheduled one for the following week, using equipment I would pick up from them.</p>
+<p>Great! But again, I'm price-sensitive now. So I went back and forth with their billing department for days. They danced around ever giving me a quote, but I finally got the billing codes they planned to use. It was a mess. They structured the billing in a nonstandard way that would have made a simple at-home sleep test cost me more than $4,000, even though I had already met my deductible on a Gold plan.</p>
+<p>So I canceled it. When I got my sleep study at the second clinic a month later, they billed it the standard way. Even with a state-of-the-art home sleep test, my out-of-pocket cost was just $80.</p>
+<p>It got better. My insurance had negotiated great rates with that clinic for supplies, including CPAP machines, and the clinic could sell machines outright instead of requiring the usual rental period. My total cost for a new AirSense 11, including masks and tubing, was $207. I saved thousands of dollars just by avoiding the more expensive clinic and understanding my insurance.</p>
+<h2>Why I built BenefitPredict</h2>
+<p>Then, just as I finally got comfortable with my plan's fee schedule and rules, I learned it was leaving King County in 2027. I would have to start over.</p>
+<p>There had to be a better way. So I did some research. It turns out health plans are legally required to publish machine-readable files with their actual contracted prices. They also publish formularies and plan documents, and many have lesser-known benefits that can lower your costs if you know to look for them. What I had been doing by hand all year to save money and make my care costs predictable should be available to everyone. Instead, it felt almost impossible to navigate.</p>
+<p>So over the last week, I've been working on a project to fix this: <a href="https://benefitpredict.org">benefitpredict.org</a>. It immediately helped me pick my own health plan for 2027. My 2026 plan was LifeWise Cascade Complete Gold, so the natural default was the same plan from its parent company, Premera Cascade Complete Gold. For my income and the care I expect next year, BenefitPredict estimates Regence Bronze Essential 9000 will cost me about $8,600 less, while keeping all of my doctors and clinics. I expected the catch to be a much worse bad year. It isn't. Bronze comes out cheaper in the best case, the expected case and the worst case. Even if something serious happened, like a cancer diagnosis, my worst case would be about $2,900 lower, because the premium savings more than cover the higher out-of-pocket limit. The real difference is timing: in a bad year, I could owe up to $12,000 in bills, instead of paying more up front as premiums. I would never have guessed that from the plan names. Now I can actually see it.</p>
+<p>More importantly, it lets me quickly compare prices across clinics, and even check the price of a procedure my doctor recommends during an appointment, in real time and offline if necessary, so I know whether to look for alternatives before I say yes.</p>
+<h2>What it does today</h2>
+<ul>
+<li><strong>Compare marketplace plans</strong> by premiums plus the care you expect, not premiums alone.</li>
+<li><strong>Estimate what you'll owe</strong> for a specific service using the prices insurers have negotiated with local clinics.</li>
+<li><strong>Check prescriptions and networks</strong> using each plan's published drug lists and provider directories.</li>
+<li><strong>Keep everything private.</strong> It's a static site. Calculations run in your browser, with no account and no tracking.</li>
+</ul>
+<p>Coverage varies by state. Washington has the most detail, most states have solid 2027 plan data, and a few still show 2026 plans until their exchanges publish complete 2027 rates. Every page says what data it has and where it came from. It's an estimator, not medical or insurance advice.</p>
+<h2>How I built it</h2>
+<p>It's almost 2027, so of course I used AI. I have years of experience building data pipelines and the kind of infrastructure this project needs. But I wanted this available before open enrollment closed, and building it the way I used to would have taken me a year. I'm not just a software engineer anymore. <a href="https://timothycrosley.com/im-a-builder-now">I'm a builder</a>. So I used OpenAI's Codex and dug in.</p>
+<p>I made the first commit on December 10. That evening, it could estimate bills for King County plans using real negotiated prices. Three days and about 200 commits later, it covered all 50 states and DC. At one point I asked the agent to improve the site "in every way" while I ran errands, and it worked in 30-minute rounds until I got back. (It also told me the Space Needle can't be used in artwork without paying royalties, so Washington gets a generic skyline instead.)</p>
+<p>What surprised me is how much of the design came from my own mistakes. The things I had learned the hard way all year became features: showing prominently when a drug needs preapproval, checking which pharmacies actually work with which plans, finding lesser-known benefits like LifeWise's free travel vaccines (page 71 of the plan booklet), and modeling a "procedure year" separately from a "maintenance year" for ongoing conditions. There's even a warning that an out-of-network urgent care can cost more than an ER. I wish I'd had that one in Ohio.</p>
+<p>The data is messier than you'd expect. A full refresh downloads about 8 GB of public files. A small Rust program converts insurers' multi-gigabyte rate files, and a few hundred Python and Node scripts match prices to plans, providers, drug lists and counties. Rate files list providers who aren't actually in a plan's network. Regence's public pharmacy finder uses a 2026 Oregon plan code even when you search from Seattle. Some states don't publish plan-by-plan premiums at all, and Washington's full claims database costs up to $72,000 a year to access.</p>
+<p>So checking the work mattered more than writing it. I had the agent audit its own output with a fine-tooth comb, and it found real bugs: a cholesterol drug priced at $0 for a 25-year-old when that coverage only applies from age 40, a 70-year-old shown a $148-a-year plan with no Medicare check, and a separate prescription deductible that was being ignored. It also simulated 1,008 households and found that in 136 of them, the cheapest plan changed depending on which clinic prices you assumed. That's why the site now tells you how confident each estimate is. In Washington, every 2027 premium is checked against the state's rate filings, and the calculator was tested against 705 of the government's standardized cost examples (having a baby, managing diabetes, treating a simple fracture).</p>
+<p>Working with AI agents changed my job more than I expected. My role became deciding what the software should solve, which qualities mattered, and when to stop. An agent with an open-ended goal never stops. I asked one for "full coverage parity across states" and woke up to 88 commits, every one of them plausibly useful. What worked was defining "done" in terms I could check: coverage levels for each state, worked through in order of how many people enroll there, with "this data isn't public" as an acceptable answer.</p>
+<p>I also changed my mind about what the site should be. I originally had it give money-saving tips. But I'm not a doctor or an insurance agent, and generic tips were the least valuable part. So I cut them. BenefitPredict now just shows the numbers, where they came from, and what they leave out. You decide.</p>
+<p>The result is a static site that costs almost nothing to run. Your inputs never leave your browser, and the code and data are open so anyone can check the numbers.</p>
+<p>I'm still working on it, but I think it's in good enough shape to help you pick a plan or get a sense of what your care will cost. Let me know what you think, and if there's any way I can improve it.</p>
+<p>Thanks!</p>
+<p>~Timothy</p>
+</div>
+
+
+<div class="comments">
+  <h2>Comments!</h2>
+  <div id="disqus_thread"></div>
+  <script type="text/javascript">
+    var disqus_shortname = 'timothycrosley-com';
+    var disqus_identifier = 'benefitpredict';
+    var disqus_url = 'https://timothycrosley.com/benefitpredict';
+    (function() {
+    var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+    dsq.src = '//timothycrosley-com.disqus.com/embed.js';
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+    })();
+  </script>
+  <noscript>Please enable JavaScript to view the comments.</noscript>
+</div>
+    </div>
+
+<script type="text/javascript">
+    var disqus_shortname = 'timothycrosley-com';
+    (function () {
+        var s = document.createElement('script'); s.async = true;
+        s.type = 'text/javascript';
+        s.src = 'https://' + disqus_shortname + '.disqus.com/count.js';
+        (document.getElementsByTagName('HEAD')[0] || document.getElementsByTagName('BODY')[0]).appendChild(s);
+    }());
+</script>
+
+  </body>
+</html>
