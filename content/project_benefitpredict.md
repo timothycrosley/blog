@@ -17,9 +17,7 @@ Image: https://timothycrosley.com/images/benefitpredict_social.png
 | Skip if: | Someone else picks your plan and pays your bills. |
 | Source: | [github.com/timothycrosley/benefitpredict](https://github.com/timothycrosley/benefitpredict) |
 
-While I was working in Ohio for Path Robotics, I was very stressed. I had just moved my family across the country, rushed to get my daughter into a good school, and decided to work with physical hardware for the first time. I really wanted to prove I could handle it all in stride and crush this new challenge. So I let my bedtime slide. I researched things late into the night and worked extra hours. It was fine. It was temporary.
-
-Well, my body didn't think it was fine. My minor hand eczema got worse and worse until it developed a nasty secondary infection. I put more cream on it and tried to ignore it. Then, one night, one of my fingers turned bright red. I tried to put it out of my mind and keep coding.
+A few years ago, while working in Ohio for Path Robotics, I was stressed, sleeping too little and ignoring my hand eczema until it developed a nasty infection. Then, one night, one of my fingers turned bright red. I tried to put it out of my mind and keep coding.
 
 It started to burn. I touched it with my other hand, and it was burning hot. Not good. Then I saw a red line start moving up from it, and I freaked out. The problem was that it was late at night, and every doctor's office or in-network urgent care I would have gone to was closed. I didn't think it was bad enough for the emergency room, or at least I hoped not, because that would be expensive. But I knew I needed to deal with it now.
 
@@ -39,7 +37,7 @@ Even so, I accidentally paid $320 more than I needed to for a routine ultrasound
 
 I didn't. But the amount of time it took to avoid mistakes like that really surprised me.
 
-A few years ago, I was diagnosed with mild sleep apnea. Since it was mild, and I was diagnosed with Barrett's esophagus around the same time, I treated the Barrett's, hoping it was the underlying cause and that both would go away. This year, despite the treatment, I kept waking up multiple times a night gasping for air. I knew I had to give in and get CPAP therapy, just like my dad had my whole life growing up.
+A few years ago, I was diagnosed with mild sleep apnea and hoped it would go away. This year, I kept waking up multiple times a night gasping for air, so I knew I had to get CPAP therapy, just like my dad had my whole life growing up.
 
 That was easier said than done. My old sleep study was too old for my insurance to accept, and the major hospital-affiliated sleep clinics on my plan had waits that would push me into the next year. I found two independent clinics that could do an at-home sleep study quickly. The first had great ratings and could see me within a week. At that appointment, they said I needed a sleep study urgently and scheduled one for the following week, using equipment I would pick up from them.
 
@@ -55,7 +53,15 @@ Then, just as I finally got comfortable with my plan's fee schedule and rules, I
 
 There had to be a better way. So I did some research. It turns out health plans are legally required to publish machine-readable files with their actual contracted prices. They also publish formularies and plan documents, and many have lesser-known benefits that can lower your costs if you know to look for them. What I had been doing by hand all year to save money and make my care costs predictable should be available to everyone. Instead, it felt almost impossible to navigate.
 
-So over the last week, I've been working on a project to fix this: [benefitpredict.org](https://benefitpredict.org). It immediately helped me pick my own health plan for 2027. My 2026 plan was LifeWise Cascade Complete Gold, so the natural default was the same plan from its parent company, Premera Cascade Complete Gold. For my income and the care I expect next year, BenefitPredict estimates Regence Bronze Essential 9000 will cost me about $8,600 less, while keeping all of my doctors and clinics. I expected the catch to be a much worse bad year. It isn't. Bronze comes out cheaper in the best case, the expected case and the worst case. Even if something serious happened, like a cancer diagnosis, my worst case would be about $2,900 lower, because the premium savings more than cover the higher out-of-pocket limit. The real difference is timing: in a bad year, I could owe up to $12,000 in bills, instead of paying more up front as premiums. I would never have guessed that from the plan names. Now I can actually see it.
+So over the last week, I've been working on a project to fix this: [benefitpredict.org](https://benefitpredict.org). It immediately helped me pick my own health plan for 2027. My 2026 plan was LifeWise Cascade Complete Gold, so the natural default was the same plan from its parent company, Premera Cascade Complete Gold. For my income and the care I expect next year, here's how it compared with Regence Bronze Essential 9000:
+
+| My estimated 2027 cost | Regence Bronze Essential 9000 | Premera Cascade Complete Gold |
+|---|---:|---:|
+| **Expected** | **$2,238** | **$10,890** |
+| Best case | $2,233 | $10,890 |
+| Worst case | $13,052 | $15,910 |
+
+That's about $8,600 less in an expected year, with all of my doctors and clinics still in network. I expected the catch to be a much worse bad year. It isn't. Bronze comes out cheaper in every case. Even if something serious happened, like a cancer diagnosis, my worst case would be about $2,900 lower, because the premium savings more than cover the higher out-of-pocket limit. The real difference is timing: in a bad year, I could owe up to $12,000 in bills, instead of paying more up front as premiums. I would never have guessed that from the plan names. Now I can actually see it.
 
 More importantly, it lets me quickly compare prices across clinics, and even check the price of a procedure my doctor recommends during an appointment, in real time and offline if necessary, so I know whether to look for alternatives before I say yes.
 
@@ -70,7 +76,7 @@ Coverage varies by state. Washington has the most detail, most states have solid
 
 ## How I built it
 
-It's almost 2027, so of course I used AI. I have years of experience building data pipelines and the kind of infrastructure this project needs. But I wanted this available before open enrollment closed, and building it the way I used to would have taken me a year. I'm not just a software engineer anymore. [I'm a builder](https://timothycrosley.com/im-a-builder-now). So I used OpenAI's Codex and dug in.
+It's almost 2027, so of course I used AI. I have years of experience building data pipelines and the kind of infrastructure this project needs. But I wanted this available before open enrollment closed, and building it the way I used to would have taken me a year. I [wrote recently](https://timothycrosley.com/im-a-builder-now) about becoming more of a builder than a coder, and this project is a good example. I used OpenAI's Codex and dug in.
 
 I made the first commit on December 10. That evening, it could estimate bills for King County plans using real negotiated prices. Three days and about 200 commits later, it covered all 50 states and DC. At one point I asked the agent to improve the site "in every way" while I ran errands, and it worked in 30-minute rounds until I got back. (It also told me the Space Needle can't be used in artwork without paying royalties, so Washington gets a generic skyline instead.)
 
@@ -86,7 +92,11 @@ I also changed my mind about what the site should be. I originally had it give m
 
 The result is a static site that costs almost nothing to run. Your inputs never leave your browser, and the code and data are open so anyone can check the numbers.
 
-I'm still working on it, but I think it's in good enough shape to help you pick a plan or get a sense of what your care will cost. Let me know what you think, and if there's any way I can improve it.
+## Try it with your own numbers
+
+Open enrollment is closing soon. In Washington, choose a plan by December 31 for coverage starting January 1. In most other states, the deadline for January 1 coverage is December 15. Enter your own household and expected care at **[benefitpredict.org](https://benefitpredict.org)** and see how your 2027 options compare.
+
+I'm still improving it, so if a number doesn't match your plan documents or a bill you received, please [let me know](https://github.com/timothycrosley/benefitpredict/issues). Every correction makes it better for the next person.
 
 Thanks!
 
